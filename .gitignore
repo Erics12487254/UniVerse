@@ -1,4 +1,4 @@
-
+cat > .gitignore <<'EOF'
 # Python
 __pycache__/
 *.py[cod]
@@ -19,21 +19,9 @@ env/
 .coverage
 htmlcov/
 
-# Python build artifacts
-build/
-dist/
-*.egg-info/
-
-# Logs
-*.log
-
-# VS Code
-# Keep shared workspace settings version-controlled.
-# .vscode/
-
-# Windows
-Thumbs.db
-Desktop.ini
+# Local databases
+*.db
 
 # macOS
 .DS_Store
+EOF
