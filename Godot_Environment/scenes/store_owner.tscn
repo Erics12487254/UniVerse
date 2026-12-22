@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/store_owner.gd" id="1_owner"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_owner"]
+radius = 0.32
+height = 1.75
+
+[node name="StoreOwner" type="CharacterBody3D"]
+floor_snap_length = 0.25
+script = ExtResource("1_owner")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.88, 0)
+shape = SubResource("CapsuleShape3D_owner")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(0, 1.58, 0)
+current = true

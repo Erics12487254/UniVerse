@@ -1,0 +1,171 @@
+SKOZY FREE ASSET LICENSE
+Version 1.0
+
+Copyright (c) 2026 Skozy. All rights reserved.
+
+Free use in personal and commercial End Products is permitted. Resale and
+redistribution of the Assets themselves, including modified or converted
+versions, are prohibited except as expressly permitted below. Free access
+does not place the Assets in the public domain.
+
+1. PARTIES AND SCOPE
+
+"Licensor" means the copyright holder publishing the Assets under the name
+Skozy. "You" means the individual or legal entity that lawfully obtains this
+free pack from Skozy or an authorized distributor.
+
+"Assets" means the models, meshes, textures, materials and other asset files
+supplied in this pack, including their components and any copies, adaptations
+or format conversions that retain protected material from those files.
+
+"End Product" means a finished game, application, simulation, visualization,
+rendered image, animation, film or other creative work in which the Assets are
+incorporated, and which is not a means of supplying reusable Assets to others.
+
+By using the Assets, you accept this license. If you do not accept it, do not
+use or distribute the Assets.
+
+2. LICENSE GRANT AND PERMITTED USE
+
+Subject to these terms, Skozy grants you a worldwide, non-exclusive,
+non-transferable, royalty-free license, at no charge, to use the Assets for
+personal and commercial projects. This license continues for the duration of
+the applicable intellectual property rights unless terminated under Section 7.
+There is no limit on the number of your projects.
+
+You may:
+- Import and use the Assets in compatible 3D software and game engines.
+- Copy, modify, optimize, combine and convert the Assets for your projects.
+- Publish, sell, monetize and distribute End Products, including client work,
+  subject to Section 3.
+- Keep private working copies and backups for your licensed use.
+
+No payment or royalties are owed to Skozy for permitted End Products.
+Attribution to Skozy is appreciated but is not required.
+
+3. DISTRIBUTION OF END PRODUCTS AND CLIENT PROJECT HANDOVER
+
+Rendered images and videos may be distributed commercially or free of charge.
+
+Interactive End Products may contain the Assets only as integrated components
+needed to operate or display the End Product. Use reasonable technical measures
+appropriate to the platform to avoid exposing reusable source asset files.
+Do not provide an asset download, extraction or export feature that gives
+recipients the Assets for independent reuse.
+
+Recipients may use the Assets only within the End Product. You may permit
+publishers and distributors to distribute that End Product on your behalf,
+but may not grant them or end users independent rights to the Assets.
+
+As a limited exception to the source-file distribution restrictions, you may
+privately deliver an editable working project to the client for whom you
+created it, including the Assets and project-specific modifications used in
+that project, provided that:
+- Both you and the receiving client hold valid licenses for every Skozy pack
+  represented in the delivery. For this free pack, the client can obtain its
+  own license at no charge by downloading the pack from Skozy or an authorized
+  distributor before handover. No proof of payment is required.
+- The delivery is a genuine working project, not an asset pack, stock library
+  or a means of distributing standalone Assets. Do not include unused Assets
+  or the original pack download merely for the client's convenience.
+- You retain the applicable copyright and license notices in the project
+  documentation and inform the client that the Assets remain subject to its
+  own license and redistribution restrictions.
+
+No additional permission from Skozy is required for a handover meeting these
+conditions. Your license is not transferred, and you grant no independent
+asset rights to the client. The client's subsequent use is governed by its
+own license. Other source-file sharing requires separate written permission
+from Skozy unless expressly authorized by the applicable marketplace license.
+
+4. PROHIBITED USE AND REDISTRIBUTION
+
+Except for distribution and client project handover permitted by Section 3,
+you must not:
+- Sell, resell, sublicense, rent, give away, share, upload or otherwise
+  distribute the Assets or their components, whether for payment or for free.
+- Distribute modified, retextured, optimized, combined or converted versions
+  of the Assets as reusable models, textures or other asset resources.
+- Include the Assets in another asset pack, stock library, downloadable
+  template, editable scene or project intended to supply reusable assets.
+- Place the Assets in public repositories, shared download folders or other
+  locations accessible to persons who obtained no license from an authorized
+  source.
+- Claim authorship or ownership of Skozy's original Assets, or remove copyright
+  and license notices from retained copies of the supplied documentation.
+
+Changing a file format, mesh, material or texture does not remove these
+restrictions from the protected material retained in the resulting asset.
+
+5. ORGANIZATIONAL USE AND THIRD PARTIES
+
+If you obtain the license on behalf of a legal entity, its employees may
+access the Assets solely for that entity's licensed projects. Access must be
+private and controlled; employees receive no independent license to reuse or
+redistribute the Assets. The entity is responsible for their compliance.
+
+Contractors, collaborators and clients outside that entity must hold their
+own valid license, unless Skozy separately authorizes their use in writing or
+the applicable marketplace license permits it. Each party can obtain this
+free pack and its license from Skozy or an authorized distributor, except that
+a client may also receive Assets within a working project under Section 3.
+
+Holding a license does not, by itself, authorize unrestricted source-file
+sharing between licensees. The client handover exception in Section 3 and any
+separate written permission or applicable marketplace terms continue to apply.
+
+6. OWNERSHIP
+
+The Assets are licensed, not transferred in ownership. Skozy and any respective
+rights holders retain ownership of the Assets and all rights not expressly
+granted here. You retain rights in your original contributions to your End
+Products, subject to the rights in the incorporated Assets. No trademark
+rights are granted.
+
+This license applies only to free packs supplied with this license. It does
+not grant rights to any separately distributed or paid Skozy packs.
+
+7. BREACH AND TERMINATION
+
+If you materially breach this license, Skozy may notify you of the breach and
+terminate the license if you do not remedy it within 30 days of that notice.
+Unauthorized source-asset distribution must stop immediately on notice.
+
+On termination, stop using and distributing the Assets, including further
+distribution in End Products, and delete the Assets and reusable copies under
+your control, except copies that applicable law requires you to retain.
+Termination does not retrospectively invalidate lawful End Product copies
+already delivered to end users. Ownership, redistribution restrictions and
+liability provisions survive termination to the extent applicable.
+
+8. WARRANTY AND LIABILITY
+
+To the extent permitted by applicable law, the Assets are supplied "as is"
+without warranties, including warranties of merchantability, fitness for a
+particular purpose or compatibility with a particular application or engine.
+
+To the extent permitted by applicable law, Skozy is not liable for indirect or
+consequential losses arising from use of the Assets. Liability that cannot
+lawfully be excluded or limited remains unaffected. Nothing in this license
+waives mandatory consumer rights or other non-waivable statutory rights.
+
+9. MARKETPLACE TERMS AND SEPARATE AGREEMENTS
+
+If obtaining the Assets is expressly governed by a mandatory marketplace asset
+license or a separate written license from Skozy, that license takes
+precedence over this document to the extent of a conflict. This document does
+not restrict rights that the applicable marketplace license expressly grants.
+
+Otherwise, this document governs use of the Assets. Descriptive statements in
+README files or technical documentation do not expand the license grant.
+Changes to this license do not retrospectively change the terms under which
+you obtained the Assets without your agreement, except as required by law.
+
+10. GENERAL TERMS AND CONTACT
+
+This license applies to the extent permitted by applicable law. If a provision
+is held unenforceable, the remaining provisions continue in effect to the
+extent legally possible. Failure to enforce a provision is not a waiver.
+
+For permissions beyond this license, contact Skozy through the seller profile
+or support channel on the storefront where you obtained this pack.
