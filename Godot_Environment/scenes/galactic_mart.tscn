@@ -1,0 +1,379 @@
+[gd_scene load_steps=22 format=3]
+
+[ext_resource type="Script" path="res://scripts/store_layout.gd" id="1_layout"]
+[ext_resource type="Script" path="res://scripts/simulation_hud.gd" id="2_hud"]
+[ext_resource type="PackedScene" path="res://scenes/stocked_display.tscn" id="3_display"]
+[ext_resource type="PackedScene" path="res://assets/models/checkout.glb" id="4_checkout"]
+[ext_resource type="PackedScene" path="res://assets/models/shopper_01.glb" id="5_shopper"]
+[ext_resource type="PackedScene" path="res://assets/models/cashier.glb" id="6_cashier"]
+[ext_resource type="PackedScene" path="res://assets/models/cart.glb" id="7_cart"]
+[ext_resource type="PackedScene" path="res://scenes/store_owner.tscn" id="8_owner"]
+[ext_resource type="Script" path="res://scripts/layout_mode.gd" id="9_layout_mode"]
+[ext_resource type="PackedScene" path="res://assets/models/gondola_mixed.glb" id="10_gondola"]
+[ext_resource type="PackedScene" path="res://assets/models/wall_shelf.glb" id="11_wall_shelf"]
+[ext_resource type="PackedScene" path="res://assets/models/fridge_drinks.glb" id="12_fridge"]
+[ext_resource type="PackedScene" path="res://assets/models/produce_fruit.glb" id="13_produce"]
+[ext_resource type="PackedScene" path="res://assets/models/soda_can.glb" id="14_soda"]
+[ext_resource type="PackedScene" path="res://assets/models/cereal.glb" id="15_cereal"]
+[ext_resource type="PackedScene" path="res://assets/models/apple.glb" id="16_apple"]
+[ext_resource type="PackedScene" path="res://scenes/stock_pickup.tscn" id="17_pickup"]
+[ext_resource type="PackedScene" path="res://assets/models/milk.glb" id="18_milk"]
+
+[sub_resource type="Environment" id="Environment_store"]
+background_mode = 1
+background_color = Color(0.025, 0.045, 0.09, 1)
+ambient_light_source = 1
+ambient_light_color = Color(0.84, 0.86, 0.9, 1)
+ambient_light_energy = 0.82
+tonemap_mode = 2
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.025, 0.055, 0.11, 0.94)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.18, 0.68, 0.93, 0.8)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_checkout"]
+size = Vector3(2.1, 2.3, 0.75)
+
+[node name="GalacticMart" type="Node3D"]
+
+[node name="StoreLayout" type="Node3D" parent="."]
+script = ExtResource("1_layout")
+
+[node name="GeneratedGeometry" type="Node3D" parent="StoreLayout"]
+
+[node name="Floor" type="Node3D" parent="StoreLayout/GeneratedGeometry"]
+
+[node name="Walls" type="Node3D" parent="StoreLayout/GeneratedGeometry"]
+
+[node name="Fixtures" type="Node3D" parent="StoreLayout"]
+
+[node name="GondolaLeft" parent="StoreLayout/Fixtures" instance=ExtResource("3_display")]
+display_title = "Gondola A"
+model_scene = ExtResource("10_gondola")
+product_scene = ExtResource("14_soda")
+footprint = Vector2(1, 0.92)
+collision_height = 1.75
+stock_count = 4
+product_id = "soda"
+label_offset = Vector3(0, 2.1, 0)
+product_origin = Vector3(-0.28, 1.42, 0.25)
+product_spacing = Vector3(0.14, 0, 0)
+product_scale = 1.4
+position = Vector3(-1.35, 0, -0.75)
+
+[node name="GondolaRight" parent="StoreLayout/Fixtures" instance=ExtResource("3_display")]
+display_title = "Gondola B"
+model_scene = ExtResource("10_gondola")
+product_scene = ExtResource("15_cereal")
+footprint = Vector2(1, 0.92)
+collision_height = 1.75
+stock_count = 4
+product_id = "cereal"
+label_offset = Vector3(0, 2.1, 0)
+product_origin = Vector3(-0.32, 1.38, 0.25)
+product_spacing = Vector3(0.11, 0, 0)
+product_scale = 0.75
+position = Vector3(1.35, 0, -0.75)
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="WallShelfLeft" parent="StoreLayout/Fixtures" instance=ExtResource("3_display")]
+display_title = "Wall Shelf"
+model_scene = ExtResource("11_wall_shelf")
+product_scene = ExtResource("15_cereal")
+footprint = Vector2(1, 0.52)
+collision_height = 2.04
+stock_count = 4
+product_id = "cereal"
+label_offset = Vector3(0, 2.35, 0)
+product_origin = Vector3(-0.3, 1.62, 0.18)
+product_spacing = Vector3(0.12, 0, 0)
+product_scale = 0.7
+position = Vector3(-2.2, 0, -3.8)
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="WallShelfCenter" parent="StoreLayout/Fixtures" instance=ExtResource("3_display")]
+display_title = "Wall Shelf 2"
+model_scene = ExtResource("11_wall_shelf")
+product_scene = ExtResource("16_apple")
+footprint = Vector2(1, 0.52)
+collision_height = 2.04
+stock_count = 4
+product_id = "apple"
+label_offset = Vector3(0, 2.35, 0)
+product_origin = Vector3(-0.28, 1.62, 0.18)
+product_spacing = Vector3(0.14, 0, 0)
+product_scale = 1.5
+position = Vector3(-1.1, 0, -3.8)
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="DrinksFridge" parent="StoreLayout/Fixtures" instance=ExtResource("3_display")]
+display_title = "Drinks Fridge"
+model_scene = ExtResource("12_fridge")
+product_scene = ExtResource("14_soda")
+footprint = Vector2(1, 0.94)
+collision_height = 2.1
+stock_count = 4
+product_id = "soda"
+label_offset = Vector3(0, 2.4, 0)
+product_origin = Vector3(-0.28, 1.85, 0.3)
+product_spacing = Vector3(0.14, 0, 0)
+product_scale = 1.4
+position = Vector3(2.4, 0, -3.72)
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="ProduceStand" parent="StoreLayout/Fixtures" instance=ExtResource("3_display")]
+display_title = "Fruit Display"
+model_scene = ExtResource("13_produce")
+product_scene = ExtResource("16_apple")
+footprint = Vector2(1, 0.9)
+collision_height = 1.5
+stock_count = 4
+label_offset = Vector3(0, 2.1, 0)
+product_origin = Vector3(-0.28, 1.25, 0.22)
+product_spacing = Vector3(0.14, 0, 0)
+product_scale = 1.7
+position = Vector3(-3.35, 0, -3.7)
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="GondolaC" parent="StoreLayout/Fixtures" instance=ExtResource("3_display")]
+display_title = "Gondola C"
+model_scene = ExtResource("10_gondola")
+product_scene = ExtResource("16_apple")
+product_id = "apple"
+footprint = Vector2(1, 0.92)
+collision_height = 1.75
+stock_count = 6
+label_offset = Vector3(0, 2.1, 0)
+product_origin = Vector3(-0.28, 1.42, 0.25)
+product_spacing = Vector3(0.14, 0, 0)
+product_scale = 1.5
+position = Vector3(-3.8, 0, -0.75)
+
+[node name="GondolaD" parent="StoreLayout/Fixtures" instance=ExtResource("3_display")]
+display_title = "Gondola D"
+model_scene = ExtResource("10_gondola")
+product_scene = ExtResource("15_cereal")
+product_id = "cereal"
+footprint = Vector2(1, 0.92)
+collision_height = 1.75
+stock_count = 6
+label_offset = Vector3(0, 2.1, 0)
+product_origin = Vector3(-0.32, 1.38, 0.25)
+product_spacing = Vector3(0.11, 0, 0)
+product_scale = 0.75
+position = Vector3(3.8, 0, -0.75)
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="MilkShelf" parent="StoreLayout/Fixtures" instance=ExtResource("3_display")]
+display_title = "Milk Shelf"
+model_scene = ExtResource("11_wall_shelf")
+product_scene = ExtResource("18_milk")
+product_id = "milk"
+footprint = Vector2(1, 0.52)
+collision_height = 2.04
+stock_count = 6
+label_offset = Vector3(0, 2.35, 0)
+product_origin = Vector3(-0.3, 1.62, 0.18)
+product_spacing = Vector3(0.12, 0, 0)
+product_scale = 0.7
+position = Vector3(0, 0, -5.2)
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="CheckoutCounter" parent="StoreLayout/Fixtures" instance=ExtResource("4_checkout")]
+position = Vector3(2.35, 0, 2.15)
+
+[node name="CheckoutCollider" type="StaticBody3D" parent="StoreLayout/Fixtures"]
+position = Vector3(2.35, 1.15, 2.15)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StoreLayout/Fixtures/CheckoutCollider"]
+shape = SubResource("BoxShape3D_checkout")
+
+[node name="VisualCharacters" type="Node3D" parent="StoreLayout"]
+
+[node name="ShopperPlaceholder" parent="StoreLayout/VisualCharacters" instance=ExtResource("5_shopper")]
+position = Vector3(-2.55, 0, 2.6)
+rotation_degrees = Vector3(0, 180, 0)
+
+[node name="ShoppingCartPlaceholder" parent="StoreLayout/VisualCharacters" instance=ExtResource("7_cart")]
+position = Vector3(-1.95, 0, 2.55)
+
+[node name="CashierPlaceholder" parent="StoreLayout/VisualCharacters" instance=ExtResource("6_cashier")]
+position = Vector3(2.55, 0, 1.4)
+
+[node name="Locations" type="Node3D" parent="StoreLayout"]
+
+[node name="Entrance" type="Node3D" parent="StoreLayout/Locations"]
+position = Vector3(0, 0, 3.9)
+
+[node name="ShelfArea" type="Node3D" parent="StoreLayout/Locations"]
+position = Vector3(0, 0, -0.75)
+
+[node name="Checkout" type="Node3D" parent="StoreLayout/Locations"]
+position = Vector3(2.35, 0, 2.15)
+
+[node name="StockPickups" type="Node3D" parent="StoreLayout"]
+
+[node name="SodaStock" parent="StoreLayout/StockPickups" instance=ExtResource("17_pickup")]
+product_id = "soda"
+display_title = "Soda"
+position = Vector3(-4.0, 0.0, 9.0)
+
+[node name="CerealStock" parent="StoreLayout/StockPickups" instance=ExtResource("17_pickup")]
+product_id = "cereal"
+display_title = "Cereal"
+position = Vector3(-2.0, 0.0, 9.0)
+
+[node name="AppleStock" parent="StoreLayout/StockPickups" instance=ExtResource("17_pickup")]
+product_id = "apple"
+display_title = "Apples"
+position = Vector3(0.0, 0.0, 9.0)
+
+[node name="MilkStock" parent="StoreLayout/StockPickups" instance=ExtResource("17_pickup")]
+product_id = "milk"
+display_title = "Milk"
+position = Vector3(2.0, 0.0, 9.0)
+
+[node name="StoreOwner" parent="." instance=ExtResource("8_owner")]
+position = Vector3(0, 0, 3.55)
+
+[node name="LayoutMode" type="Node" parent="."]
+script = ExtResource("9_layout_mode")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_store")
+
+[node name="KeyLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-55, -28, 0)
+light_color = Color(1, 0.96, 0.88, 1)
+light_energy = 0.78
+shadow_enabled = false
+
+[node name="HUD" type="CanvasLayer" parent="."]
+process_mode = 3
+script = ExtResource("2_hud")
+
+[node name="Panel" type="PanelContainer" parent="HUD"]
+offset_left = 24.0
+offset_top = 24.0
+offset_right = 420.0
+offset_bottom = 354.0
+visible = false
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="Margin" type="MarginContainer" parent="HUD/Panel"]
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 16
+
+[node name="Content" type="VBoxContainer" parent="HUD/Panel/Margin"]
+theme_override_constants/separation = 7
+
+[node name="Title" type="Label" parent="HUD/Panel/Margin/Content"]
+theme_override_colors/font_color = Color(0.48, 0.9, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "GALACTIC MART"
+
+[node name="Subtitle" type="Label" parent="HUD/Panel/Margin/Content"]
+theme_override_colors/font_color = Color(0.75, 0.83, 0.94, 1)
+text = "STORE OWNER PROTOTYPE"
+
+[node name="Status" type="Label" parent="HUD/Panel/Margin/Content"]
+theme_override_colors/font_color = Color(0.42, 0.95, 0.68, 1)
+text = "ENVIRONMENT ACTIVE"
+
+[node name="ModeStatus" type="Label" parent="HUD/Panel/Margin/Content"]
+theme_override_colors/font_color = Color(1, 0.8, 0.38, 1)
+theme_override_font_sizes/font_size = 13
+text = "LAYOUT: OFF"
+
+[node name="ControlsHint" type="Label" parent="HUD/Panel/Margin/Content"]
+theme_override_colors/font_color = Color(0.82, 0.87, 0.96, 1)
+theme_override_font_sizes/font_size = 13
+text = "WASD: move | Mouse: look | V: capture mouse\nE: open inventory | F: collect 1 item / restock 1 item\nL: layout mode | Q: show or hide this help panel"
+
+[node name="ModeHelp" type="Label" parent="HUD/Panel/Margin/Content"]
+theme_override_colors/font_color = Color(0.55, 0.83, 1, 1)
+theme_override_font_sizes/font_size = 13
+text = "Layout: click display, move cursor, click to place\nQ/E rotate | Right-click or Esc cancels"
+
+[node name="Controls" type="HBoxContainer" parent="HUD/Panel/Margin/Content"]
+theme_override_constants/separation = 7
+
+[node name="StartButton" type="Button" parent="HUD/Panel/Margin/Content/Controls"]
+custom_minimum_size = Vector2(88, 36)
+text = "START"
+
+[node name="PauseButton" type="Button" parent="HUD/Panel/Margin/Content/Controls"]
+custom_minimum_size = Vector2(88, 36)
+text = "PAUSE"
+
+[node name="ResetButton" type="Button" parent="HUD/Panel/Margin/Content/Controls"]
+custom_minimum_size = Vector2(88, 36)
+text = "RESET"
+
+[node name="InventoryPanel" type="PanelContainer" parent="HUD"]
+visible = false
+offset_left = 900.0
+offset_top = 28.0
+offset_right = 1240.0
+offset_bottom = 330.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="InventoryMargin" type="MarginContainer" parent="HUD/InventoryPanel"]
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 14
+
+[node name="InventoryContent" type="VBoxContainer" parent="HUD/InventoryPanel/InventoryMargin"]
+theme_override_constants/separation = 10
+
+[node name="InventoryTitle" type="Label" parent="HUD/InventoryPanel/InventoryMargin/InventoryContent"]
+theme_override_colors/font_color = Color(0.48, 0.9, 1, 1)
+theme_override_font_sizes/font_size = 23
+text = "OWNER INVENTORY"
+
+[node name="InventoryList" type="Label" parent="HUD/InventoryPanel/InventoryMargin/InventoryContent"]
+theme_override_colors/font_color = Color(0.88, 0.93, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Capacity: 0 / 6\n\nEmpty"
+
+[node name="InteractionHint" type="Label" parent="HUD"]
+anchors_preset = 10
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -260.0
+offset_top = -76.0
+offset_right = 260.0
+offset_bottom = -42.0
+theme_override_colors/font_color = Color(0.92, 0.97, 1, 1)
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+visible = false
+
+[node name="Crosshair" type="Label" parent="HUD"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -12.0
+offset_top = -16.0
+offset_right = 12.0
+offset_bottom = 16.0
+theme_override_colors/font_color = Color(0.65, 0.95, 1, 0.9)
+theme_override_font_sizes/font_size = 24
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "+"

@@ -1,0 +1,43 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/stock_pickup.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/warehouse/SM_WLG_CardboardBox_01.fbx" id="2_box"]
+[ext_resource type="PackedScene" path="res://assets/warehouse/SM_WLG_WoodenPallet_01.fbx" id="3_pallet"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_stock"]
+size = Vector3(1.0, 1.0, 1.0)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_crate"]
+albedo_color = Color(0.55, 0.31, 0.15, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_crate"]
+material = SubResource("StandardMaterial3D_crate")
+
+[node name="StockPickup" type="StaticBody3D"]
+collision_layer = 1
+collision_mask = 1
+script = ExtResource("1")
+
+[node name="Crate" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.5, 0)
+mesh = SubResource("BoxMesh_crate")
+
+[node name="CardboardBoxModel" parent="." instance=ExtResource("2_box")]
+position = Vector3(0, 0.1, 0)
+scale = Vector3(0.45, 0.45, 0.45)
+
+[node name="WoodenPalletModel" parent="." instance=ExtResource("3_pallet")]
+position = Vector3(0, 0.02, 0)
+scale = Vector3(0.6, 0.6, 0.6)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.5, 0)
+shape = SubResource("BoxShape3D_stock")
+
+[node name="Label" type="Label3D" parent="."]
+position = Vector3(0, 1.35, 0)
+billboard = 1
+font_size = 28
+pixel_size = 0.006
+outline_size = 6
+modulate = Color(0.75, 0.95, 1, 1)
