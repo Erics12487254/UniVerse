@@ -1,3 +1,4 @@
+cat > .gitignore <<'EOF'
 # Python
 __pycache__/
 *.py[cod]
@@ -8,18 +9,19 @@ __pycache__/
 venv/
 env/
 
-# Testing and coverage
-.pytest_cache/
-.coverage
-htmlcov/
-
 # Environment variables and secrets
 .env
 .env.*
 !.env.example
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
 
 # Local databases
 *.db
 
 # macOS
 .DS_Store
+EOF
